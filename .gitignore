@@ -1,0 +1,25 @@
+# 环境与安装状态（包含数据库凭证、应用密钥与站点配置）
+.env
+install.lock
+
+# 运行时数据目录（保留目录占位文件 .gitkeep）
+keys/*
+!keys/.gitkeep
+logs/*
+!logs/.gitkeep
+public/textures/*
+!public/textures/.gitkeep
+
+# 遗留上传目录
+public/uploads/
+
+# 临时文件与日志
+*.log
+*.tmp
+*.bak
+
+# 编辑器与操作系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

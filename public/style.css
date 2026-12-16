@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #0f172a; }
+.page { min-height: 100vh; }
+.header { display: flex; align-items: center; justify-content: space-between; color: #fff; }
+.title { font-size: 20px; font-weight: 600; color: #e2e8f0; }
+.block { margin-bottom: 16px; }
+.profile-item, .oauth-item { border: 1px solid #e5e7eb; padding: 12px; border-radius: 8px; margin: 12px 0; background: #fff; }
+.profile-name, .oauth-name { font-weight: 600; margin-bottom: 8px; }
+.muted { color: #94a3b8; font-size: 12px; }
+.section-title { font-weight: 600; margin-bottom: 8px; }
+.mt-8 { margin-top: 8px; }
+.mt-12 { margin-top: 12px; }
+.drag-link { text-decoration: none; }
+.center-msg { color: #e2e8f0; text-align: center; padding-top: 40px; }
